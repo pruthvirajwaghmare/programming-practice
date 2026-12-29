@@ -1,0 +1,72 @@
+name: Compile and smoke-test programs
+
+on:
+  push:
+    paths:
+      - "c/**"
+      - "cpp/**"
+      - "java/**"
+      - "python/**"
+      - ".github/workflows/compile-and-test.yml"
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up compilers and Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile C programs
+        run: |
+          set -e
+          for file in c/*.c; do
+            output="/tmp/$(basename "${file%.c}")"
+            gcc -std=c11 -Wall -Wextra -Werror "$file" -o "$output"
+          done
+
+      - name: Run C programs
+        run: |
+          printf '12 + 5\n' | /tmp/calculator
+          printf '17\n' | /tmp/prime_check
+          printf '121\n' | /tmp/palindrome_number
+          printf '1\n2\n3\n' | /tmp/quiz_game
+
+      - name: Compile C++ programs
+        run: |
+          set -e
+          for file in cpp/*.cpp; do
+            output="/tmp/$(basename "${file%.cpp}")"
+            g++ -std=c++17 -Wall -Wextra -Werror "$file" -o "$output"
+          done
+
+      - name: Run C++ programs
+        run: |
+          printf '80\n85\n90\n75\n70\n' | /tmp/student_marks
+          printf '5\n' | /tmp/factorial
+          printf '1\nAlgorithms\nRobert\n2\n3\nAlgorithms\n0\n' | /tmp/library_catalog
+          # The guessing game uses a random secret, so compile it but do not run it unattended.
+
+      - name: Compile and run Java programs
+        run: |
+          set -e
+          mkdir -p /tmp/java-classes
+          javac -Xlint:all -Werror -d /tmp/java-classes java/*.java
+          printf '12\n+\n5\n' | java -cp /tmp/java-classes Calculator
+          printf '8\n' | java -cp /tmp/java-classes EvenOdd
+          printf 'hello\n' | java -cp /tmp/java-classes ReverseString
+          printf '1\nAsha\n2\n3\nAsha\n0\n' | java -cp /tmp/java-classes StudentManagement
+
+      - name: Check and run Python programs
+        run: |
+          set -e
+          python -m py_compile python/*.py
+          printf '1\nRead a book\n2\n4\n' | python python/to_do_list.py
+          printf '12\n' | python python/password_generator.py
+          printf 'Hello world\nPython is fun\n\n' | python python/word_counter.py
+          printf '1\nLunch\n120\n3\n0\n' | python python/expense_tracker.py
