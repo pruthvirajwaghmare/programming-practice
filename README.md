@@ -1,0 +1,43 @@
+# Programming Practice
+
+A collection of beginner-friendly programming exercises and small projects written while learning and practising programming.
+
+## Languages
+
+- C
+- C++
+- Java
+- Python
+
+## Projects and examples
+
+### C
+- `c/calculator.c` — menu-driven calculator using basic arithmetic.
+- `c/prime_check.c` — checks whether a number is prime.
+- `c/palindrome_number.c` — checks whether an integer is a palindrome.
+
+### C++
+- `cpp/student_marks.cpp` — calculates total, average, and grade for a student.
+- `cpp/number_guessing.cpp` — simple number guessing game.
+- `cpp/factorial.cpp` — calculates factorial using a loop.
+
+### Java
+- `java/Calculator.java` — basic calculator using methods and a switch statement.
+- `java/EvenOdd.java` — checks whether a number is even or odd.
+- `java/ReverseString.java` — reverses a string.
+
+### Python
+- `python/to_do_list.py` — small command-line to-do list.
+- `python/password_generator.py` — generates a random password.
+- `python/word_counter.py` — counts words and characters in text.
+
+## Running the programs
+
+Use a compiler or interpreter for the language:
+
+- C: `gcc filename.c -o program && ./program`
+- C++: `g++ filename.cpp -o program && ./program`
+- Java: `javac ClassName.java && java ClassName`
+- Python: `python filename.py`
+
+These are practice projects. Feel free to explore, modify, and improve them.
