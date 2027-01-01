@@ -16,24 +16,36 @@ A collection of beginner-friendly programming exercises and small projects writt
 - `c/prime_check.c` — checks whether a number is prime.
 - `c/palindrome_number.c` — checks whether an integer is a palindrome.
 - `c/quiz_game.c` — a short multiple-choice quiz with a score.
+- `c/fibonacci.c` — prints the Fibonacci series.
+- `c/bubble_sort.c` — sorts numbers using bubble sort.
+- `c/matrix_addition.c` — adds two matrices.
 
 ### C++
 - `cpp/student_marks.cpp` — calculates total, average, and grade for a student.
 - `cpp/number_guessing.cpp` — simple number guessing game.
 - `cpp/factorial.cpp` — calculates factorial using a loop.
 - `cpp/library_catalog.cpp` — add, list, and search for books.
+- `cpp/bank_account.cpp` — deposit, withdraw and check a balance using a class.
+- `cpp/stack_demo.cpp` — checks for balanced brackets using a stack.
+- `cpp/binary_search.cpp` — sorts a list and searches it.
 
 ### Java
 - `java/Calculator.java` — basic calculator using methods and a switch statement.
 - `java/EvenOdd.java` — checks whether a number is even or odd.
 - `java/ReverseString.java` — reverses a string.
 - `java/StudentManagement.java` — add, view, and search student names.
+- `java/Factorial.java` — calculates large factorials with `BigInteger`.
+- `java/GradeCalculator.java` — converts marks to a grade.
+- `java/VowelCounter.java` — counts vowels and consonants.
 
 ### Python
 - `python/to_do_list.py` — small command-line to-do list.
 - `python/password_generator.py` — generates a random password.
 - `python/word_counter.py` — counts words and characters in text.
 - `python/expense_tracker.py` — record expenses and calculate total spending.
+- `python/temperature_converter.py` — converts between Celsius and Fahrenheit.
+- `python/anagram_checker.py` — checks whether two texts are anagrams.
+- `python/contact_book.py` — add, search and list contacts.
 
 ## Running the programs
 

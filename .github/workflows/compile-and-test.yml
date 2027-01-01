@@ -36,6 +36,9 @@ jobs:
           printf '17\n' | /tmp/prime_check
           printf '121\n' | /tmp/palindrome_number
           printf '1\n2\n3\n' | /tmp/quiz_game
+          printf '10\n' | /tmp/fibonacci
+          printf '4\n3 1 4 2\n' | /tmp/bubble_sort
+          printf '1 2\n1 2\n3 4\n' | /tmp/matrix_addition
 
       - name: Compile C++ programs
         run: |
@@ -50,6 +53,9 @@ jobs:
           printf '80\n85\n90\n75\n70\n' | /tmp/student_marks
           printf '5\n' | /tmp/factorial
           printf '1\nAlgorithms\nRobert\n2\n3\nAlgorithms\n0\n' | /tmp/library_catalog
+          printf '1\n500\n2\n200\n3\n0\n' | /tmp/bank_account
+          printf '{[()]}\n' | /tmp/stack_demo
+          printf '23\n' | /tmp/binary_search
           # The guessing game uses a random secret, so compile it but do not run it unattended.
 
       - name: Compile and run Java programs
@@ -61,6 +67,9 @@ jobs:
           printf '8\n' | java -cp /tmp/java-classes EvenOdd
           printf 'hello\n' | java -cp /tmp/java-classes ReverseString
           printf '1\nAsha\n2\n3\nAsha\n0\n' | java -cp /tmp/java-classes StudentManagement
+          printf '20\n' | java -cp /tmp/java-classes Factorial
+          printf '82\n' | java -cp /tmp/java-classes GradeCalculator
+          printf 'Hello World\n' | java -cp /tmp/java-classes VowelCounter
 
       - name: Check and run Python programs
         run: |
@@ -70,3 +79,6 @@ jobs:
           printf '12\n' | python python/password_generator.py
           printf 'Hello world\nPython is fun\n\n' | python python/word_counter.py
           printf '1\nLunch\n120\n3\n0\n' | python python/expense_tracker.py
+          printf '1\n37\n' | python python/temperature_converter.py
+          printf 'listen\nsilent\n' | python python/anagram_checker.py
+          printf '1\nAsha\n12345\n3\n0\n' | python python/contact_book.py
