@@ -22,6 +22,9 @@ A collection of beginner-friendly programming exercises and small projects writt
 - `c/gcd.c` — greatest common divisor.
 - `c/linear_search.c` — linear search.
 - `c/reverse_number.c` — reverses a number.
+- `c/largest_element.c` — largest element.
+- `c/sum_of_digits.c` — sum of digits.
+- `c/vowel_count.c` — vowel count.
 
 ### C++
 - `cpp/student_marks.cpp` — calculates total, average, and grade for a student.
@@ -34,6 +37,9 @@ A collection of beginner-friendly programming exercises and small projects writt
 - `cpp/shapes.cpp` — polymorphism with shapes.
 - `cpp/queue_demo.cpp` — queue basics.
 - `cpp/matrix_transpose.cpp` — matrix transpose.
+- `cpp/character_frequency.cpp` — character frequency.
+- `cpp/swap_template.cpp` — swap template.
+- `cpp/vector_average.cpp` — vector average.
 
 ### Java
 - `java/Calculator.java` — basic calculator using methods and a switch statement.
@@ -46,6 +52,9 @@ A collection of beginner-friendly programming exercises and small projects writt
 - `java/Palindrome.java` — palindrome check.
 - `java/BankAccount.java` — deposit and withdraw.
 - `java/MultiplicationTable.java` — multiplication table.
+- `java/ArraySum.java` — array sum.
+- `java/PrimeNumbers.java` — prime numbers.
+- `java/SwapNumbers.java` — swap numbers.
 
 ### Python
 - `python/to_do_list.py` — small command-line to-do list.
@@ -58,6 +67,9 @@ A collection of beginner-friendly programming exercises and small projects writt
 - `python/armstrong.py` — Armstrong numbers.
 - `python/binary_converter.py` — decimal and binary.
 - `python/leap_year.py` — leap year check.
+- `python/fizz_buzz.py` — fizz buzz.
+- `python/remove_duplicates.py` — remove duplicates.
+- `python/second_largest.py` — second largest.
 
 ## Running the programs
 
