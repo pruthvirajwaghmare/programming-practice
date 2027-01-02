@@ -19,6 +19,9 @@ A collection of beginner-friendly programming exercises and small projects writt
 - `c/fibonacci.c` — prints the Fibonacci series.
 - `c/bubble_sort.c` — sorts numbers using bubble sort.
 - `c/matrix_addition.c` — adds two matrices.
+- `c/gcd.c` — greatest common divisor.
+- `c/linear_search.c` — linear search.
+- `c/reverse_number.c` — reverses a number.
 
 ### C++
 - `cpp/student_marks.cpp` — calculates total, average, and grade for a student.
@@ -28,6 +31,9 @@ A collection of beginner-friendly programming exercises and small projects writt
 - `cpp/bank_account.cpp` — deposit, withdraw and check a balance using a class.
 - `cpp/stack_demo.cpp` — checks for balanced brackets using a stack.
 - `cpp/binary_search.cpp` — sorts a list and searches it.
+- `cpp/shapes.cpp` — polymorphism with shapes.
+- `cpp/queue_demo.cpp` — queue basics.
+- `cpp/matrix_transpose.cpp` — matrix transpose.
 
 ### Java
 - `java/Calculator.java` — basic calculator using methods and a switch statement.
@@ -37,6 +43,9 @@ A collection of beginner-friendly programming exercises and small projects writt
 - `java/Factorial.java` — calculates large factorials with `BigInteger`.
 - `java/GradeCalculator.java` — converts marks to a grade.
 - `java/VowelCounter.java` — counts vowels and consonants.
+- `java/Palindrome.java` — palindrome check.
+- `java/BankAccount.java` — deposit and withdraw.
+- `java/MultiplicationTable.java` — multiplication table.
 
 ### Python
 - `python/to_do_list.py` — small command-line to-do list.
@@ -46,6 +55,9 @@ A collection of beginner-friendly programming exercises and small projects writt
 - `python/temperature_converter.py` — converts between Celsius and Fahrenheit.
 - `python/anagram_checker.py` — checks whether two texts are anagrams.
 - `python/contact_book.py` — add, search and list contacts.
+- `python/armstrong.py` — Armstrong numbers.
+- `python/binary_converter.py` — decimal and binary.
+- `python/leap_year.py` — leap year check.
 
 ## Running the programs
 
