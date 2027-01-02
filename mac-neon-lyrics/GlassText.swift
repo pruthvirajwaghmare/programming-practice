@@ -4,13 +4,13 @@ import CoreText
 /// The outlines of wrapped, centred text in SF Pro, so glass can be cut to the letters themselves.
 struct TextShape: Shape {
     let text: String
-    let size: CGFloat
+    let font: NSFont
 
     private var attributed: NSAttributedString {
         let style = NSMutableParagraphStyle()
         style.alignment = .center
         return NSAttributedString(string: text, attributes: [
-            .font: NSFont.systemFont(ofSize: size, weight: .heavy),
+            .font: font,
             .paragraphStyle: style,
         ])
     }
@@ -20,7 +20,7 @@ struct TextShape: Shape {
         let setter = CTFramesetterCreateWithAttributedString(attributed)
         let fit = CTFramesetterSuggestFrameSizeWithConstraints(
             setter, CFRange(), nil, CGSize(width: width, height: .greatestFiniteMagnitude), nil)
-        return CGSize(width: width, height: ceil(fit.height) + size * 0.2)
+        return CGSize(width: width, height: ceil(fit.height) + font.pointSize * 0.25)
     }
 
     func path(in rect: CGRect) -> Path {
@@ -58,15 +58,15 @@ struct TextShape: Shape {
 struct GlassText: View {
     let text: String
     let color: Color
+    var face: Face = .sanFrancisco
+    var size: CGFloat = 52
 
     var body: some View {
-        let shape = TextShape(text: text, size: 48)
+        let shape = TextShape(text: text, font: face.font(size: size))
         shape
-            .fill(color.opacity(0.35))
-            .glassEffect(.clear.tint(color.opacity(0.5)), in: shape)
-            .overlay(shape.stroke(color, lineWidth: 1.2))
-            .shadow(color: color.opacity(0.9), radius: 10)
-            .shadow(color: color.opacity(0.5), radius: 28)
+            .fill(LinearGradient(colors: [.white.opacity(0.55), color.opacity(0.5)],
+                                 startPoint: .top, endPoint: .bottom))
+            .glassEffect(.regular.tint(color.opacity(0.65)), in: shape)
             .accessibilityElement()
             .accessibilityLabel(text)
     }

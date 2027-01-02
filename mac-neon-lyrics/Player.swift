@@ -11,7 +11,10 @@ enum Source: String, CaseIterable {
 final class PlayerModel: ObservableObject {
     @Published var title = ""
     @Published var artist = ""
-    @Published var artwork: NSImage?
+    @Published var artwork: NSImage? {
+        didSet { palette = artwork.map(Palette.from) ?? Palette.fallback }
+    }
+    @Published var palette = Palette.fallback
     @Published var lines: [LyricLine] = []
     @Published var synced = false
     @Published var isPlaying = false

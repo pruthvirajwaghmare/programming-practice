@@ -1,7 +1,7 @@
 # Neon Lyrics for Mac
 
-Shows lyrics for the song playing in Apple Music or Spotify, with neon Liquid Glass text,
-blurred album art and rain. Needs macOS 26 or later.
+Shows lyrics for the song playing in Apple Music or Spotify, with Liquid Glass text,
+a clock, blurred album art and rain. Colours follow the album art and the mood of English lyrics. Needs macOS 26 or later.
 
 ## Install
 1. Download `NeonLyrics.zip` from the newest Neon Lyrics entry in
@@ -14,6 +14,8 @@ blurred album art and rain. Needs macOS 26 or later.
 ## Notes
 - The song title and artist are sent to [LRCLIB](https://lrclib.net) to find lyrics. Some songs have none.
 - YouTube is not supported yet.
+- Turn on **Idle screen** to go full screen after 2 idle minutes while music plays. The app must stay open.
+  This keeps the display on; it is not the macOS lock screen.
 
 ## Build it yourself
 Run `./build.sh` (Xcode 26 or later).
