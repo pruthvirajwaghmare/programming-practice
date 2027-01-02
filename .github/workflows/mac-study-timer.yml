@@ -1,0 +1,23 @@
+name: Build Mac Study Timer
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "mac-study-timer/**"
+      - ".github/workflows/mac-study-timer.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./mac-study-timer/build.sh
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "study-timer-${{ github.run_number }}" mac-study-timer/build/StudyTimer.zip --title "Study Timer ${{ github.run_number }}" --notes "Mac app. See mac-study-timer/README.md to install." --target "$GITHUB_SHA"
